@@ -18,7 +18,7 @@ Setup commands
  
     navigate to home directory
 
-     git clone https://github.com//TaxEvaders.git
+     git clone https://github.com/wrachel/TaxEvaders.git
 
     cd TaxEvaders
 
