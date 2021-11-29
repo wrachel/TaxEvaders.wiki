@@ -1,1 +1,1 @@
-# Hardware
+Model: Raspberry Pi 4
