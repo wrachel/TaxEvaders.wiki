@@ -1,1 +1,1 @@
-We are not the NSA.
+Model: Raspberry Pi 4
