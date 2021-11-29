@@ -31,21 +31,21 @@ Creating a service
 
     directory with symlinks (shortcuts to other files)
  
-  sudo touch AllHailTheHolyScrumMaster.service
+    sudo touch TaxEvaders.service
  
-  sudo systemctl start AllHailTheHolyScrumMaster
+    sudo systemctl start TaxEvaders
  
-  sudo systemctl status AllHailTheHolyScrumMaster
+    sudo systemctl status TaxEvaders
  
-  cd /etc/nginx/sites-available
+     cd /etc/nginx/sites-available
  
-  sudo touch AllHailTheHolyScrumMaster
+    sudo touch TaxEvaders
  
-  sudo ln -s /etc/nginx/sites-available/AllHailTheHolyScrumMaster /etc/nginx/sites-enabled
+    sudo ln -s /etc/nginx/sites-available/TaxEvaders /etc/nginx/sites-enabled
  
-  sudo nginx -t
+    sudo nginx -t
  
-  sudo systemctl restart nginx
+    sudo systemctl restart nginx
 
 
   
