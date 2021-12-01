@@ -1,11 +1,7 @@
-What are your Scrum Board likes/challenges?
+Scrum Board will be well organized. All tasks will be created as issues that are delegated to certain people. When tasks are finished, they will be moved from the "In-progress" column to "Completed" column. All old tasks (from the previous week or sprint weeks) should be moved to the "Backlog" column. 
 
-What are Friday/Monday Delivery likes/challenges?
+The Review column will contain a Review ticket for the Friday/Monday Delivery. It will contain an organized compilation of all the requirements for that week, with links to tangibles. As tasks are completed, our Deployment Manager will update the deployed website with all relevant updates. 
 
-What style will you use when starting your Scrum Board?
+Any issues that come up with the Scrum Board will be dealt with as a team, with the Scrum Master facilitating conversation between team members. Issues from Teacher or Crossover will be marked down on the Review Ticket, and new tickets will be assigned accordingly to deal with those issues. 
 
-How will you handle issues that come up on your Scrum Board?  Issues from Teacher or Crossover?
-
-Do you know of great examples of improvement you have observed from Twitter posts?  Scrum Team you observed?  Comments that were made on your former projects?
-
-What actions should we take in Tri 2 to get better at the management of Issues?
+To better manage the Scrum Team, Scrum Board, and issues, this trimester will consist of better organization. This includes proper use of the different columns as specified above and updating all issues with tangibles as they are completed. 
