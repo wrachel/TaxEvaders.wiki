@@ -10,15 +10,15 @@ Plans:
 
 Setup instance:
 
-1. Choose ubuntu 20
+   1. Choose ubuntu 20
 
-2. on choose instance type, choose t2.micro to be free tier eligible
+   2. on choose instance type, choose t2.micro to be free tier eligible
 
-3. use default settings on steps 3-5
+   3. use default settings on steps 3-5
 
-4. On configure security group step, add rules for http and https, change ssh "source" to "my ip"
+   4. On configure security group step, add rules for http and https, change ssh "source" to "my ip"
 
-5. hit review and launch, create a new ssh key and download the ssh key
+   5. hit review and launch, create a new ssh key and download the ssh key
 
 SSH command to access instance:
     
