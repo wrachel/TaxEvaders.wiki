@@ -22,38 +22,38 @@ Setup instance:
 
 SSH command to access instance:
     
-     -open up cmd
+     open up cmd
 
-     -type: ssh -i sshkeypathfile ubuntu@publicipv4dnsofinstance
+     type: ssh -i sshkeypathfile ubuntu@publicipv4dnsofinstance
 
 After successful SSH login:
 
 1. update instance:
      
-        -sudo apt update
+        sudo apt update
 
-        -sudo apt upgrade
+        sudo apt upgrade
 
 2.downloading java and maven:
 
-        -sudo apt install default-jre
+        sudo apt install default-jre
 
-        -sudo apt install default-jdk
+        sudo apt install default-jdk
 
-        -sudo apt install maven
+        sudo apt install maven
 
 3.clone, build java web application(building a work in progress)
-        -cd
+        cd
 
-        -git clone urlofgithubrepository(in my case it would be https://github.com/wrachel/TaxEvaders.git)
+        git clone urlofgithubrepository(in my case it would be https://github.com/wrachel/TaxEvaders.git)
 
-        -cd TaxEvaders
+        cd TaxEvaders
 
 4.Prep website for internet
 
-       -sudo nano /etc/systemd/system/TaxEvaders.service
+       sudo nano /etc/systemd/system/TaxEvaders.service
 
-       -copy and paste:
+       copy and paste:
 
 [Unit]
 
@@ -75,9 +75,9 @@ WantedBy=multi-user.target
 
 5.run and enable service file
 
-       -sudo systemctl start nighthawk_csa
+       sudo systemctl start nighthawk_csa
 
-       -systemctl status nightawk_csa
+       systemctl status nightawk_csa
       
-       -sudo systemctl enable nighthawk_csa
+       sudo systemctl enable nighthawk_csa
 
