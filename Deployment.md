@@ -30,14 +30,14 @@ After successful SSH login:
 
 1. update instance:
      
-      -sudo apt update
+        -sudo apt update
 
-      -sudo apt upgrade
+        -sudo apt upgrade
 
 2.downloading java and maven:
 
-      -sudo apt install default-jre
+        -sudo apt install default-jre
 
-      -sudo apt install default-jdk
+        -sudo apt install default-jdk
 
-      -sudo apt install maven
+        -sudo apt install maven
