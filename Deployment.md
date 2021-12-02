@@ -41,3 +41,34 @@ After successful SSH login:
         -sudo apt install default-jdk
 
         -sudo apt install maven
+
+3.clone, build java web application(building a work in progress)
+        -cd
+
+        -git clone urlofgithubrepository(in my case it would be https://github.com/wrachel/TaxEvaders.git)
+
+        -cd TaxEvaders
+
+4.Prep website for internet
+
+       -sudo nano /etc/systemd/system/TaxEvaders.service
+
+       -copy and paste:
+
+[Unit]
+
+Description=Java
+
+After=network.target
+
+[Service]
+
+User=ubuntu
+
+Restart=always
+
+ExecStart=java -jar /home/ubuntu/nighthawk_csa/target/csa-0.0.1-SNAPSHOT.jar   <---edit this line as appropriate
+
+[Install]
+
+WantedBy=multi-user.target 
