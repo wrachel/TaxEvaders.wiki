@@ -26,3 +26,7 @@ SSH command:
 
      -type: ssh -i sshkeypathfile ubuntu@publicipv4dnsofinstance
 
+After successful SSH login:
+
+ update instance
+
