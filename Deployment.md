@@ -49,6 +49,9 @@ After successful SSH login:
 
         cd TaxEvaders
 
+        mvn clean install
+
+
 4.service file for website
 
        sudo nano /etc/systemd/system/TaxEvaders.service
