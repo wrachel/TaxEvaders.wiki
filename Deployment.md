@@ -83,6 +83,8 @@ WantedBy=multi-user.target
 
 6. enable website to be retrievable by nginx
 
+        sudo nano /etc/nginx/sites-available/TaxEvaders
+
         server {
 
            listen 80;
@@ -96,4 +98,20 @@ WantedBy=multi-user.target
            }
 
          }
-       
+
+         test configuration, not part of the file:
+                 
+                     sudo ln -s /etc/nginx/sites-available/TaxEvaders/etc/nginx/sites-enabled
+ 
+                     sudo nginx -t
+
+7. restart nginx
+
+         sudo systemctl restart nginx
+
+
+8. use freenom to registor public ip address to domain 
+
+
+                     
+
