@@ -49,7 +49,7 @@ After successful SSH login:
 
         cd TaxEvaders
 
-4.Prep website for internet
+4.service file for website
 
        sudo nano /etc/systemd/system/TaxEvaders.service
 
@@ -81,3 +81,19 @@ WantedBy=multi-user.target
       
        sudo systemctl enable nighthawk_csa
 
+6. enable website to be retrievable by nginx
+
+        server {
+
+           listen 80;
+
+           server_name csa.nighthawkcoders.cf;
+
+           location / {
+
+           proxy_pass http://localhost:8080;
+
+           }
+
+         }
+       
