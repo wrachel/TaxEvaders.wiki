@@ -24,5 +24,5 @@ SSH command:
     
      -open up cmd
 
-     -type: ssh -i _sshkeypathfile_ ubuntu@_publicipv4dnsofinstance_
+     -type: ssh -i sshkeypathfile ubuntu@publicipv4dnsofinstance
 
