@@ -1,1 +1,5 @@
 Welcome to the TaxEvaders wiki!
+
+This wiki contains more on TaxEvaders' rules and documentation. It's contains our original ideation process, including [brain writes](https://github.com/wrachel/TaxEvaders/wiki/Brain-Write), [key features](https://github.com/wrachel/TaxEvaders/wiki/10-to-12-Key-Ideas), and [wireframes](https://github.com/wrachel/TaxEvaders/wiki/Wire-Frame).
+
+It also contains [documentation for deployment](https://github.com/wrachel/TaxEvaders/wiki/Deployment): how our group has decided to deploy our website, and more rules, such as [GitHub management](https://github.com/wrachel/TaxEvaders/wiki/BOF-Github-Admins-Questions) and more on [how our Scrum Team is organized and operated](https://github.com/wrachel/TaxEvaders/wiki/Scrum-Team-Management-Plan:-BOF-Scrum-Masters-Questions).
