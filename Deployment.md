@@ -1,4 +1,4 @@
-1. Set up Amazon aws account
-2. launch EC2 instance, select ubuntu, preferably ubuntu 18 
-3. 
-  
+Specs:
+    AWS ubuntu 18 EC2 instance 
+
+          used to host and deploy website 
