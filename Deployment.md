@@ -20,7 +20,7 @@ Setup instance:
 
 5. hit review and launch, create a new ssh key and download the ssh key
 
-SSH command:
+SSH command to access instance:
     
      -open up cmd
 
@@ -28,5 +28,16 @@ SSH command:
 
 After successful SSH login:
 
- update instance
+1. update instance:
+     
+      -sudo apt update
 
+      -sudo apt upgrade
+
+2.downloading java and maven:
+
+      -sudo apt install default-jre
+
+      -sudo apt install default-jdk
+
+      -sudo apt install maven
