@@ -73,8 +73,11 @@ ExecStart=java -jar /home/ubuntu/nighthawk_csa/target/csa-0.0.1-SNAPSHOT.jar   <
 
 WantedBy=multi-user.target 
 
-5. run and enable service file
+5.run and enable service file
 
-      -sudo systemctl start nighthawk_csa
+       -sudo systemctl start nighthawk_csa
 
-      -systemctl status nightawk_csa
+       -systemctl status nightawk_csa
+      
+       -sudo systemctl enable nighthawk_csa
+
