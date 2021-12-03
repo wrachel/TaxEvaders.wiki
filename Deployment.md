@@ -1,3 +1,5 @@
+All people must be finished by 8 p.m. the night before the teacher/scrum team review so our Deployment manager has time to deploy by 11:59 p.m. the night before the teacher/scrum team review.
+
 Specs:
 
        AWS ubuntu 20 EC2 instance 
