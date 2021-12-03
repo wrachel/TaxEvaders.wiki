@@ -42,7 +42,8 @@ After successful SSH login:
 
         sudo apt install maven
 
-3.clone, build java web application(building a work in progress)
+3.clone, build java web application(building a work in progress currently due to difficulties in code)
+        
         cd
 
         git clone urlofgithubrepository(in my case it would be https://github.com/wrachel/TaxEvaders.git)
