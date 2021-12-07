@@ -5,10 +5,12 @@ Specs:
        AWS ubuntu 20 EC2 instance 
 
               -used to host and deploy website 
+              url:taxevasion.pentahex.xyz
 
 Plans:
 
     -Deploy website through the EC2 instance and update it at least once a week
+
 
 Setup instance:
 
