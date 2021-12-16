@@ -121,5 +121,9 @@ WantedBy=multi-user.target
 8. use freenom to registor public ip address to domain 
 
 
+
+
+
+
                      
 
