@@ -1,4 +1,4 @@
-     enter machine first
+enter machine first
 
 commands:
 
