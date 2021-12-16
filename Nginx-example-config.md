@@ -12,8 +12,8 @@
     include /etc/letsencrypt/options-ssl-nginx.conf; # managed by Certbot
     ssl_dhparam /etc/letsencrypt/ssl-dhparams.pem; # managed by Certbot
 
-   }
-   server {
+    }
+    server {
     if ($host = secretsanta.pentahex.xyz) {
         return 301 https://$host$request_uri;
     } # managed by Certbot
