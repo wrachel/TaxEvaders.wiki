@@ -1,4 +1,4 @@
-server {
+    server {
     server_name secretsanta.pentahex.xyz;
     location / {
         proxy_set_header Host $host;
@@ -12,8 +12,8 @@ server {
     include /etc/letsencrypt/options-ssl-nginx.conf; # managed by Certbot
     ssl_dhparam /etc/letsencrypt/ssl-dhparams.pem; # managed by Certbot
 
-}
-server {
+   }
+   server {
     if ($host = secretsanta.pentahex.xyz) {
         return 301 https://$host$request_uri;
     } # managed by Certbot
@@ -24,8 +24,8 @@ server {
     return 404; # managed by Certbot
 
 
-}
-server {
+    }
+    server {
     server_name taxevasion.pentahex.xyz;
     location / {
         proxy_set_header Host $host;
@@ -39,10 +39,10 @@ server {
     include /etc/letsencrypt/options-ssl-nginx.conf; # managed by Certbot
     ssl_dhparam /etc/letsencrypt/ssl-dhparams.pem; # managed by Certbot
 
-}
+     }
 
 
-server {
+    server {
     if ($host = taxevasion.pentahex.xyz) {
         return 301 https://$host$request_uri;
     } # managed by Certbot
