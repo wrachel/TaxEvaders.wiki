@@ -22,11 +22,17 @@ The 3.0 makes it so that the result will be 0.6 instead of 0.
 * Truth Tables ![table image](https://github.com/wrachel/TaxEvaders/blob/main/src/main/resources/static/images/truth-table.png)
 
 * De Morgan's Law || is "or" and && is and. For ||, either statement has to be true in order for the boolean to be true, and for && both statements have to be true in order for the boolean to be true. ![De Morgan's Law](https://github.com/wrachel/TaxEvaders/blob/main/src/main/resources/static/images/demorganelaw.png)
-* Comparing Numbers
-* Comparing Strings
-* Comparing Objects
-* for loop, enhanced for loop
+
+* Comparing Numbers, Comparing Strings, Comparing Objects
+> 
+
+* for loop is essentially a simplified while loop while enhanced for loop will iterate through an array
+> Example of enhanced for loop: https://github.com/wrachel/TaxEvaders/blob/main/src/main/java/com/project/frqs/rachel/rachelfrq6.java#L15
+Example of for loop: https://github.com/wrachel/TaxEvaders/blob/main/src/main/java/com/project/frqs/rachel/RachelFRQ6Q2.java#L59-L66
+
 * while loop versus do while loop
+
+
 * nested loops
 * Big O notation (Hash map, Binary Search, Single loop, Nested Loop)
 * Creating a Class, describe Naming Conventions
