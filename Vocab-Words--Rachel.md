@@ -25,9 +25,9 @@ The 3.0 makes it so that the result will be 0.6 instead of 0.
 
 * Comparing Numbers, Comparing Strings, Comparing Objects
 > equals() method to compare the actual value of a String, or == to compare if the String points to the same java object
-> primitive variables (ints) can be compared using ==
-> Objects compared using equals() method
-> Example:
+primitive variables (ints) can be compared using ==
+Objects compared using equals() method
+Example:
 
 * for loop is essentially a simplified while loop while enhanced for loop will iterate through an array
 > Example of enhanced for loop: https://github.com/wrachel/TaxEvaders/blob/main/src/main/java/com/project/frqs/rachel/rachelfrq6.java#L15
