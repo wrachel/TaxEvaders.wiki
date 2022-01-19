@@ -3,6 +3,7 @@ Casting is converting data from one data type to another data type. Specifically
 > Example: 
 double x = 3.0/5;
 The 3.0 makes it so that the result will be 0.6 instead of 0.
+
 * Casting, specifically for Truncating or Rounding: integers do not store decimal points and truncate all decimal points, so casting is typically used to change an int to a double when decimal points are needed, or from a double to an int when truncating is needed.
 > Example: https://github.com/wrachel/TaxEvaders/blob/main/src/main/java/com/project/frqs/rachel/RachelFRQ6Q2.java#L30
 
@@ -12,9 +13,14 @@ The 3.0 makes it so that the result will be 0.6 instead of 0.
 * Concatenation, rules on mixed type Concatenation: Use the + Operator
 > Example: https://github.com/wrachel/TaxEvaders/blob/main/src/main/java/com/project/frqs/rachel/rachelfrq4.java#L20     concatenates an int and char by using the "+" operator to create a String
 
-* Math class, specifically Random usage
-* Compound Boolean Expression
+* Math class, specifically Random usage: Math class has many methods, it can return the absolute value, do more complex math expressions, but more specifically use the Random method which will generate a random double number greater than or equal to 0.0 and less than 1.0. 
+> Example: 
+
+* Compound Boolean Expression: == equals, != does not equal, < less than, > greater than, >= greater than or equal to, <= less than or equal to.
+> Example:
+
 * Truth Tables
+
 * De Morgan's Law
 * Comparing Numbers
 * Comparing Strings
