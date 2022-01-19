@@ -6,7 +6,7 @@ double x = 3.0/5;
 The 3.0 makes it so that the result will be 0.6 instead of 0.
 
 
-* Wrapper Classes, why wrap int, double
+* Wrapper Classes: changes primitive data types (like int, double, boolean) into objects. This is typically used to act like objects, so they can be added to HashMaps, etc.
 > Example:
 
 
@@ -21,7 +21,7 @@ The 3.0 makes it so that the result will be 0.6 instead of 0.
 
 * Truth Tables ![table image](https://github.com/wrachel/TaxEvaders/blob/main/src/main/resources/static/images/truth-table.png)
 
-* De Morgan's Law
+* De Morgan's Law || is "or" and && is and. For ||, either statement has to be true in order for the boolean to be true, and for && both statements have to be true in order for the boolean to be true. ![De Morgan's Law](https://github.com/wrachel/TaxEvaders/blob/main/src/main/resources/static/images/demorganelaw.png)
 * Comparing Numbers
 * Comparing Strings
 * Comparing Objects
