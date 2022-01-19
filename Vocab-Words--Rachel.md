@@ -51,10 +51,16 @@ while loop iterates through a loop while a boolean condition is true, while a do
 > Example:
 
 ### nested loops
-
+One loop inside another loop. 
+> Example: 
 
 ### Big O notation (Hash map, Binary Search, Single loop, Nested Loop)
+????
+
 ### Creating a Class, describe Naming Conventions
+mixed case where first letter of the internal word is capitalized. Keep class names simple & descriptive.
+> Example: https://github.com/wrachel/TaxEvaders/blob/main/src/main/java/com/project/passwordmanager/controllers/rachel/rachController.java#L16
+
 ### Constructor, describe why there is no return
 ### Accessor methods, relationship to getter
 ### Mutator methods, relationship to setter, describe void return type
