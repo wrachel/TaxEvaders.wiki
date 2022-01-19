@@ -1,4 +1,4 @@
-* Casting, specifically for Division> 
+* Casting, specifically for Division: 
 Casting is converting data from one data type to another data type. Specifically for Division, this usually refers to changing the data type from an int to a double so that the result is accurate if decimal points are needed.
 > Example: 
 double x = 3.0/5;
