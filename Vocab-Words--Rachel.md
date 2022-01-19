@@ -7,11 +7,13 @@ double x = 3.0/5;
 The 3.0 makes it so that the result will be 0.6 instead of 0.
 
 
-### Wrapper Classes: changes primitive data types (like int, double, boolean) into objects. This is typically used to act like objects, so they can be added to HashMaps, etc.
+### Wrapper Classes
+changes primitive data types (like int, double, boolean) into objects. This is typically used to act like objects, so they can be added to HashMaps, etc.
 > Example:
 
 
-###  Concatenation, rules on mixed type Concatenation: Use the + Operator
+###  Concatenation, rules on mixed type Concatenation
+ Use the + Operator
 > Example: https://github.com/wrachel/TaxEvaders/blob/main/src/main/java/com/project/frqs/rachel/rachelfrq4.java#L20     concatenates an int and char by using the "+" operator to create a String
 
 ### Math class, specifically Random usage: Math class has many methods, it can return the absolute value, do more complex math expressions, but more specifically use the Random method which will generate a random double number greater than or equal to 0.0 and less than 1.0. 
@@ -43,9 +45,12 @@ The 3.0 makes it so that the result will be 0.6 instead of 0.
 Example of for loop: https://github.com/wrachel/TaxEvaders/blob/main/src/main/java/com/project/frqs/rachel/RachelFRQ6Q2.java#L59-L66
 
 ### while loop versus do while loop
-
+while loop iterates through a loop while a boolean condition is true, while a do while does a specific action while a boolean condition is true. The while loop tests the condition at the start of each iteration while the do while loop tests the condition after the first iteration has completed.
+> Example:
 
 ### nested loops
+
+
 ### Big O notation (Hash map, Binary Search, Single loop, Nested Loop)
 ### Creating a Class, describe Naming Conventions
 ### Constructor, describe why there is no return
