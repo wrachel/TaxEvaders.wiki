@@ -19,7 +19,7 @@ The 3.0 makes it so that the result will be 0.6 instead of 0.
 * Compound Boolean Expression: == equals, != does not equal, < less than, > greater than, >= greater than or equal to, <= less than or equal to.
 > Example:
 
-* Truth Tables [table image](https://github.com/wrachel/TaxEvaders/blob/main/src/main/resources/static/images/truth-table.png)
+* Truth Tables ![table image](https://github.com/wrachel/TaxEvaders/blob/main/src/main/resources/static/images/truth-table.png)
 
 * De Morgan's Law
 * Comparing Numbers
