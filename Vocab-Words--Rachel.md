@@ -16,7 +16,8 @@ changes primitive data types (like int, double, boolean) into objects. This is t
  Use the + Operator
 > Example: https://github.com/wrachel/TaxEvaders/blob/main/src/main/java/com/project/frqs/rachel/rachelfrq4.java#L20     concatenates an int and char by using the "+" operator to create a String
 
-### Math class, specifically Random usage: Math class has many methods, it can return the absolute value, do more complex math expressions, but more specifically use the Random method which will generate a random double number greater than or equal to 0.0 and less than 1.0. 
+### Math class, specifically Random usage:
+ Math class has many methods, it can return the absolute value, do more complex math expressions, but more specifically use the Random method which will generate a random double number greater than or equal to 0.0 and less than 1.0. 
 > Example: 
 
 ### Compound Boolean Expression
@@ -28,7 +29,8 @@ changes primitive data types (like int, double, boolean) into objects. This is t
 * <= less than or equal to
 > Example:
 
-### Truth Tables ![table image](https://github.com/wrachel/TaxEvaders/blob/main/src/main/resources/static/images/truth-table.png)
+### Truth Tables 
+![table image](https://github.com/wrachel/TaxEvaders/blob/main/src/main/resources/static/images/truth-table.png)
 
 ### De Morgan's Law 
 * || is "or" and && is and. For ||, either statement has to be true in order for the boolean to be true, and for && both statements have to be true in order for the boolean to be true. ![De Morgan's Law](https://github.com/wrachel/TaxEvaders/blob/main/src/main/resources/static/images/demorganelaw.png)
