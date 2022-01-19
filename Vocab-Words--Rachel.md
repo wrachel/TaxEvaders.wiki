@@ -16,18 +16,25 @@ The 3.0 makes it so that the result will be 0.6 instead of 0.
 * Math class, specifically Random usage: Math class has many methods, it can return the absolute value, do more complex math expressions, but more specifically use the Random method which will generate a random double number greater than or equal to 0.0 and less than 1.0. 
 > Example: 
 
-* Compound Boolean Expression: == equals, != does not equal, < less than, > greater than, >= greater than or equal to, <= less than or equal to.
+# Compound Boolean Expression
+* == equals
+* != does not equal
+* < less than
+* > greater than 
+* >= greater than or equal to
+* <= less than or equal to
 > Example:
 
-* Truth Tables ![table image](https://github.com/wrachel/TaxEvaders/blob/main/src/main/resources/static/images/truth-table.png)
+# Truth Tables ![table image](https://github.com/wrachel/TaxEvaders/blob/main/src/main/resources/static/images/truth-table.png)
 
-* De Morgan's Law || is "or" and && is and. For ||, either statement has to be true in order for the boolean to be true, and for && both statements have to be true in order for the boolean to be true. ![De Morgan's Law](https://github.com/wrachel/TaxEvaders/blob/main/src/main/resources/static/images/demorganelaw.png)
+# De Morgan's Law 
+* || is "or" and && is and. For ||, either statement has to be true in order for the boolean to be true, and for && both statements have to be true in order for the boolean to be true. ![De Morgan's Law](https://github.com/wrachel/TaxEvaders/blob/main/src/main/resources/static/images/demorganelaw.png)
 
-* Comparing Numbers, Comparing Strings, Comparing Objects
-> equals() method to compare the actual value of a String, or == to compare if the String points to the same java object
-primitive variables (ints) can be compared using ==
-Objects compared using equals() method
-Example:
+# Comparing Numbers, Comparing Strings, Comparing Objects
+* equals() method to compare the actual value of a String, or == to compare if the String points to the same java object
+* primitive variables (ints) can be compared using ==
+* Objects compared using equals() method
+> Example:
 
 * for loop is essentially a simplified while loop while enhanced for loop will iterate through an array
 > Example of enhanced for loop: https://github.com/wrachel/TaxEvaders/blob/main/src/main/java/com/project/frqs/rachel/rachelfrq6.java#L15
