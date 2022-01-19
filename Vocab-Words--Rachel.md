@@ -7,6 +7,7 @@ The 3.0 makes it so that the result will be 0.6 instead of 0.
 
 
 * Wrapper Classes, why wrap int, double
+> Example:
 
 
 * Concatenation, rules on mixed type Concatenation: Use the + Operator
