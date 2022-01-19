@@ -1,10 +1,12 @@
 * Casting, specifically for Division
-> Casting is converting data from one data type to another data type. Specifically for Division, this usually refers to changing the data type from an int to a double so that the result is accurate if decimal points are needed.
-Example: 
+
+***
+Casting is converting data from one data type to another data type. Specifically for Division, this usually refers to changing the data type from an int to a double so that the result is accurate if decimal points are needed.
+> Example: 
 double x = 3.0/5;
 The 3.0 makes it so that the result will be 0.6 instead of 0.
 * Casting, specifically for Truncating or Rounding
-
+> Use the + Operator
 
 * Wrapper Classes, why wrap int, double
 
