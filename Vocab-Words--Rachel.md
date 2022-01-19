@@ -3,8 +3,9 @@ Casting is converting data from one data type to another data type. Specifically
 > Example: 
 double x = 3.0/5;
 The 3.0 makes it so that the result will be 0.6 instead of 0.
-* Casting, specifically for Truncating or Rounding
-> Use the + Operator
+* Casting, specifically for Truncating or Rounding: integers do not store decimal points and truncate all decimal points, so casting is typically used to change an int to a double when decimal points are needed, or from a double to an int when truncating is needed.
+> Example: 
+* Use the + Operator
 
 * Wrapper Classes, why wrap int, double
 
