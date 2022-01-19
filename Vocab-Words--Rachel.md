@@ -11,7 +11,7 @@ The 3.0 makes it so that the result will be 0.6 instead of 0.
 
 
 * Concatenation, rules on mixed type Concatenation
-
+> Example: https://github.com/wrachel/TaxEvaders/blob/main/src/main/java/com/project/frqs/rachel/rachelfrq4.java#L20     concatenates an int and char by using the "+" operator to create a String
 
 * Math class, specifically Random usage
 * Compound Boolean Expression
