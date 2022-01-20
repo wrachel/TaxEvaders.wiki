@@ -62,17 +62,54 @@ mixed case where first letter of the internal word is capitalized. Keep class na
 > Example: https://github.com/wrachel/TaxEvaders/blob/main/src/main/java/com/project/passwordmanager/controllers/rachel/rachController.java#L16
 
 ### Constructor, describe why there is no return
+Constructors are a non-static method with a void return type. It is the method that is called when an object is instantiated. 
+> Example: https://github.com/wrachel/TaxEvaders/blob/main/src/main/java/com/project/frqs/rachel/rachel_frq4_game.java#L9-L13 or 
+https://github.com/wrachel/TaxEvaders/blob/main/src/main/java/com/project/frqs/rachel/rachel_Invitation.java#L7-L10
+
+
 ### Accessor methods, relationship to getter
+Another term for "getters" -> essentially retrieve information about an object. 
+> Example: https://github.com/wrachel/TaxEvaders/blob/main/src/main/java/com/project/frqs/rachel/rachelfrq5q2.java#L29-L31
+
 ### Mutator methods, relationship to setter, describe void return type
+Essentially a setter -> essentially "set" information about an object. They have a void return type, or essentially they do not need a return statement. 
+> Example: 
+
 ### Static variables, Class variables
+
+
 ### Static methods, Class methods
 ### this Keyword
+when the same name used for the instance variable is used for a parameter, the "this" keyword can be used to delineate between the two. This refers to the current object in a method or constructor. 
+> Example: https://github.com/wrachel/TaxEvaders/blob/main/src/main/java/com/project/frqs/rachel/rachelfrq5q2.java#L9-L16
+
 ### main method, tester methods
+tester methods: Used in console, essentially console print statements that are used to check whether certain code is working. The main method is minimal work and runs the project.
+> Example: main method- https://github.com/wrachel/TaxEvaders/blob/main/src/main/java/com/project/passwordmanager/Main.java & tester method - https://github.com/wrachel/TaxEvaders/blob/main/src/main/java/com/project/frqs/rachel/LightSequence.java#L22
+
 ### Inheritance, extends
+When one class (subclass/child class) inherits the functionality of the parent class
+> Example: https://github.com/wrachel/nighthawk_csa/blob/master/src/main/java/com/nighthawk/csa/mvc/DataOps/genericDataModel/Animal.java#L7 
+
 ### Subclass constructor, super Keyword
+The superclass constructor is called from the first line of a subclass constructor using the keyword super(). The super keyword calls parent class' constructors. 
+> Example: https://github.com/wrachel/nighthawk_csa/blob/master/src/main/java/com/nighthawk/csa/mvc/DataOps/genericDataModel/Animal.java#L21-L23
+
 ### Overloading a method, same name different parameters
+allows a class to have more than one method having the same name, but with different arguments/parameters. 
+> Example: https://github.com/wrachel/TaxEvaders/blob/main/src/main/java/com/project/frqs/rachel/rachelfrq5q2.java#L9-L16
+
 ### Overriding a method, same signature of a method
+
+
 ### Abstract Class, Abstract Method
+
+
 ### Object superclass methods: toString(), compare(), clone()
+
+
 ### Late binding of object, referencing superclass object, ie Animal a = new Chicken(); Animal b = new Goat();
+
+
 ### Polymorphism: any of overloading, overriding, late binding
+
