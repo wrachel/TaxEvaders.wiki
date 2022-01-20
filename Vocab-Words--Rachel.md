@@ -110,13 +110,17 @@ allows a class to have more than one method having the same name, but with diffe
 > Example: https://github.com/wrachel/TaxEvaders/blob/main/src/main/java/com/project/frqs/rachel/rachelfrq5q2.java#L9-L16
 
 ### Overriding a method, same signature of a method
-
+When the overriding method has the same name, number & type of parameters and same return type as the method it overrides. Seen in polymorphism.
+> Example: https://github.com/wrachel/nighthawk_csa/blob/master/src/main/java/com/nighthawk/csa/mvc/DataOps/genericDataModel/Animal.java#L36-L50
 
 ### Abstract Class, Abstract Method
-
+A class or method that is declared abstract. Abstract classes can not be instantiated but can have subclasses where the abstract class must be inherited. Abstract methods can only be used in an abstract class. They have no body, which is provided by the subclass.
+> Example: https://github.com/wrachel/nighthawk_csa/blob/master/src/main/java/com/nighthawk/csa/mvc/DataOps/genericDataModel/Generics.java#L12 and 
 
 ### Object superclass methods: toString(), compare(), clone()
-
+toString() returns value in a string format 
+Overriding toString() method - able to return value of object
+> Example: https://github.com/wrachel/nighthawk_csa/blob/master/src/main/java/com/nighthawk/csa/mvc/DataOps/genericDataModel/Generics.java#L23
 
 ### Late binding of object, referencing superclass object, ie Animal a = new Chicken(); Animal b = new Goat();
 
