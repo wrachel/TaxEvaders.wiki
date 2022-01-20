@@ -52,7 +52,7 @@ Example of for loop: https://github.com/wrachel/TaxEvaders/blob/main/src/main/ja
 
 ### while loop versus do while loop
 while loop iterates through a loop while a boolean condition is true, while a do while does a specific action while a boolean condition is true. The while loop tests the condition at the start of each iteration while the do while loop tests the condition after the first iteration has completed.
-> Example: 
+> Example of while loop: https://github.com/wrachel/TaxEvaders/blob/main/src/main/java/com/project/frqs/bryant/CoinGame.java#L46-L66 
 
 ### nested loops
 One loop inside another loop. 
