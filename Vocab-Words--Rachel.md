@@ -52,7 +52,7 @@ while loop iterates through a loop while a boolean condition is true, while a do
 
 ### nested loops
 One loop inside another loop. 
-> Example: 
+> Example: if loop nested in a for loop https://github.com/wrachel/TaxEvaders/blob/main/src/main/java/com/project/frqs/rachel/rachel_frq4_game.java#L38-L58
 
 ### Big O notation (Hash map, Binary Search, Single loop, Nested Loop)
 ????
