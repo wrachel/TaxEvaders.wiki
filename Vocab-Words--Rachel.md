@@ -59,7 +59,11 @@ One loop inside another loop.
 > Example: if loop nested in a for loop https://github.com/wrachel/TaxEvaders/blob/main/src/main/java/com/project/frqs/rachel/rachel_frq4_game.java#L38-L58
 
 ### Big O notation (Hash map, Binary Search, Single loop, Nested Loop)
-????
+The mathematical notation that describes the limit behavior of a function as it tends towards a value or infinity. Essentially, it helps explain the overall efficiency or scalability of a certain algorithm by explaining how long it takes an algorithm to run.
+* Example: O(1) time is constant time, runs relative to input. Input array could be 1 item or 100000 items but the method requires one step.
+* Example: O(n) is linear time, n is the number of items in the array; has to do an action n times
+* Example: O(n^2) method runs in quadratic time, so if n=10, then action has to occur 100 times or 10^2. 
+* n is typically input or size of input
 
 ### Creating a Class, describe Naming Conventions
 mixed case where first letter of the internal word is capitalized. Keep class names simple & descriptive.
