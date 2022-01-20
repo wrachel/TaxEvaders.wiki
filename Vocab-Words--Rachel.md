@@ -27,19 +27,21 @@ changes primitive data types (like int, double, boolean) into objects. This is t
 * > greater than 
 * >= greater than or equal to
 * <= less than or equal to
-> Example:
+> Example: https://github.com/wrachel/TaxEvaders/blob/main/src/main/java/com/project/frqs/rachel/rachel_frq4_game.java#L26
 
 ### Truth Tables 
 ![table image](https://github.com/wrachel/TaxEvaders/blob/main/src/main/resources/static/images/truth-table.png)
+> Example: https://github.com/wrachel/TaxEvaders/blob/main/src/main/java/com/project/frqs/rachel/rachel_frq4_game.java#L26
 
 ### De Morgan's Law 
 * || is "or" and && is and. For ||, either statement has to be true in order for the boolean to be true, and for && both statements have to be true in order for the boolean to be true. ![De Morgan's Law](https://github.com/wrachel/TaxEvaders/blob/main/src/main/resources/static/images/demorganelaw.png)
+> Example: https://github.com/wrachel/TaxEvaders/blob/main/src/main/java/com/project/frqs/rachel/rachel_frq4_game.java#L26
 
 ### Comparing Numbers, Comparing Strings, Comparing Objects
 * equals() method to compare the actual value of a String, or == to compare if the String points to the same java object
 * primitive variables (ints) can be compared using ==
 * Objects compared using equals() method
-> Example:
+> Example: https://github.com/wrachel/TaxEvaders/blob/main/src/main/java/com/project/frqs/rachel/rachelfrq3.java#L44-L51
 
 ### for loop & enhanced for loop
 * for loop is essentially a simplified while loop while enhanced for loop will iterate through an array
@@ -48,7 +50,7 @@ Example of for loop: https://github.com/wrachel/TaxEvaders/blob/main/src/main/ja
 
 ### while loop versus do while loop
 while loop iterates through a loop while a boolean condition is true, while a do while does a specific action while a boolean condition is true. The while loop tests the condition at the start of each iteration while the do while loop tests the condition after the first iteration has completed.
-> Example:
+> Example: 
 
 ### nested loops
 One loop inside another loop. 
@@ -73,7 +75,9 @@ Another term for "getters" -> essentially retrieve information about an object.
 
 ### Mutator methods, relationship to setter, describe void return type
 Essentially a setter -> essentially "set" information about an object. They have a void return type, or essentially they do not need a return statement. 
-> Example: 
+> Example: public void setName(String name){
+     this.name = name;
+}
 
 ### Static variables, Class variables
 
