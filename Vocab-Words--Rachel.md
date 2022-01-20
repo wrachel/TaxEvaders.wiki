@@ -26,7 +26,7 @@ changes primitive data types (like int, double, boolean) into objects. This is t
 * == equals
 * != does not equal
 * < less than
-* > greater than 
+* greater than is ">" 
 * >= greater than or equal to
 * <= less than or equal to
 > Example: https://github.com/wrachel/TaxEvaders/blob/main/src/main/java/com/project/frqs/rachel/rachel_frq4_game.java#L26
