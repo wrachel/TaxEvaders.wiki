@@ -124,11 +124,31 @@ Overriding toString() method - able to return value of object
 
 ### Late binding of object, referencing superclass object, ie Animal a = new Chicken(); Animal b = new Goat();
 When an object is assigned to a variable declared to be of type Object. Essentially cases of run time polymorphism are late binding (happen at compile time, can't be overridden)
-> Example: 
+> Example: https://github.com/wrachel/nighthawk_csa/blob/master/src/main/java/com/nighthawk/csa/mvc/DataOps/genericDataModel/Alphabet.java#L61
+
 
 ### Polymorphism: any of overloading, overriding, late binding
 Object can take many forms; can pass more than one is-a test 
 * compile-time polymorphism: call method resolved at compile-time
 * run time polymorphism : call method resolved at run time
 > Example: 
-
+class DisplayOverloading
+{
+    public void disp(char c)
+    {
+         System.out.println(c);
+    }
+    public void disp(char c, int num)  
+    {
+         System.out.println(c + " "+num);
+    }
+}
+class Sample
+{
+   public static void main(String args[])
+   {
+       DisplayOverloading obj = new DisplayOverloading();
+       obj.disp('a');
+       obj.disp('a',10);
+   }
+}
