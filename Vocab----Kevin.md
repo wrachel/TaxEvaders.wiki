@@ -1,5 +1,12 @@
 ### Casting, specifically for Division
+converting data from one data type to another
+```java
+int a = 3
+int b = 7
 
+double c = (double) (a / b)
+```
+> in the example above, if `(a / b)` wasn't casted, `c` would equal `0` instead of `0.4285...`.
 ### Casting, specifically for Truncating or Rounding
 ### Wrapper Classes, why wrap int, double
 ### Concatenation, rules on mixed type Concatenation
