@@ -136,3 +136,9 @@ Object can take many forms; can pass more than one is-a test
 * compile-time polymorphism: call method resolved at compile-time
 * run time polymorphism : call method resolved at run time
 > Example: ![example](https://github.com/wrachel/TaxEvaders/blob/main/src/main/resources/static/images/overloading.PNG)
+
+### Web API, REST, FETCH, Async, Request, Response
+> Example: https://github.com/wrachel/TaxEvaders/blob/main/src/main/java/com/project/passwordmanager/controllers/controller.java#L302-L315
+
+### CRUD
+> Example: https://github.com/wrachel/TaxEvaders/blob/main/src/main/java/com/project/passwordmanager/sql_helper.java#L29
