@@ -88,6 +88,7 @@ Essentially a setter -> essentially "set" information about an object. They have
 ### Static variables, Class variables
 Static variables (class variables) are declared with the "static keyword." They belong to a class  
 > Example: public static int i;
+> Example: https://github.com/wrachel/TaxEvaders/blob/main/src/main/java/com/project/frqs/bryant/passwordGenerator.java#L5
 
 ### Static methods, Class methods
 Methods that can be called without creating on object of class. For example, the main() method. They can only call other static methods. 
