@@ -131,24 +131,4 @@ When an object is assigned to a variable declared to be of type Object. Essentia
 Object can take many forms; can pass more than one is-a test 
 * compile-time polymorphism: call method resolved at compile-time
 * run time polymorphism : call method resolved at run time
-> Example: 
-class DisplayOverloading
-{
-    public void disp(char c)
-    {
-         System.out.println(c);
-    }
-    public void disp(char c, int num)  
-    {
-         System.out.println(c + " "+num);
-    }
-}
-class Sample
-{
-   public static void main(String args[])
-   {
-       DisplayOverloading obj = new DisplayOverloading();
-       obj.disp('a');
-       obj.disp('a',10);
-   }
-}
+> Example: ![example](https://github.com/wrachel/TaxEvaders/blob/main/src/main/resources/static/images/overloading.PNG)
