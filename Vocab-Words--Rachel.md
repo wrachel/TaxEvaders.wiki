@@ -8,8 +8,8 @@ The 3.0 makes it so that the result will be 0.6 instead of 0.
 
 
 ### Wrapper Classes
-changes primitive data types (like int, double, boolean) into objects. This is typically used to act like objects, so they can be added to HashMaps, etc.
-> Example:
+changes primitive data types (like int, double, boolean) into objects. This is typically used to act like objects, so they can be added to HashMaps, etc. Use capital letters for wrapper class.
+> Example: Integer k = new Integer(53);
 
 
 ###  Concatenation, rules on mixed type Concatenation
@@ -18,7 +18,7 @@ changes primitive data types (like int, double, boolean) into objects. This is t
 
 ### Math class, specifically Random usage:
  Math class has many methods, it can return the absolute value, do more complex math expressions, but more specifically use the Random method which will generate a random double number greater than or equal to 0.0 and less than 1.0. 
-> Example: 
+> Example: (int)(Math.random() * 10) prints a random integer between 0 and 10. 
 
 ### Compound Boolean Expression
 * == equals
@@ -80,9 +80,13 @@ Essentially a setter -> essentially "set" information about an object. They have
 }
 
 ### Static variables, Class variables
-
+Static variables (class variables) are declared with the "static keyword." They belong to a class  
+> Example: public static int i;
 
 ### Static methods, Class methods
+Methods that can be called without creating on object of class. For example, the main() method. They can only call other static methods. 
+> Example: https://github.com/wrachel/TaxEvaders/blob/main/src/main/java/com/project/passwordmanager/Main.java#L11
+
 ### this Keyword
 when the same name used for the instance variable is used for a parameter, the "this" keyword can be used to delineate between the two. This refers to the current object in a method or constructor. 
 > Example: https://github.com/wrachel/TaxEvaders/blob/main/src/main/java/com/project/frqs/rachel/rachelfrq5q2.java#L9-L16
