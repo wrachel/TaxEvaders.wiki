@@ -241,7 +241,7 @@ public class Poodle extends Dog {
 }
 ```
 
-### Overriding a method, same signature of a method
+### Overriding a method, same signature of a method // Late binding of object, referencing superclass object
 allows a child class to implement a method that has already been implemented by one of its parent classes
 ```java
 public class Fruit {
@@ -259,6 +259,37 @@ public class Orange extends Fruit {
 ```
 
 ### Abstract Class, Abstract Method
+you cannot create an instance of or an object for an abstract class
+
+abstract methods can only be used by the class that inherits the abstract class. it has no implementations.
+```java
+abstract class Student {
+  abstract void study();
+  void sleep() {
+  System.out.println("What is sleep?");  
+  }
+}
+
+class Bob extends Student {
+  void study() {
+  System.out.println("I'm studying, mom!");
+  }
+}
+```
 ### Object superclass methods: toString(), compare(), clone()
-### Late binding of object, referencing superclass object, ie Animal a = new Chicken(); Animal b = new Goat();
+toString() returns a value in string format
+
+compare() compares two integers (x,y) and returns
+- 0 if x==y
+- -1 if x<y
+- 1 if x>y
+
+clone() creates an exact copy of an object; creates a new instance of the class and initializes it identically to the given object
+
+
 ### Polymorphism: any of overloading, overriding, late binding
+when we have many classes that are related to each other by inheritance
+
+overloading: methods have same name, but different params (early binding)
+
+overriding: subclass provides its own implementation of a method already provided by superclass (late binding)
