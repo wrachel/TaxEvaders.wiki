@@ -1,3 +1,5 @@
+# FRQ Terms
+
 ### Casting, specifically for Division // Casting, specifically for Truncating or Rounding
 converting data from one data type to another
 ```java
@@ -293,3 +295,22 @@ when we have many classes that are related to each other by inheritance
 overloading: methods have same name, but different params (early binding)
 
 overriding: subclass provides its own implementation of a method already provided by superclass (late binding)
+
+# PBL Terms
+
+### Web API, REST, FETCH, Async, Request, Response // CRUD
+A Web API is an application programming interface for a web server or browser. It allows access to specific features or data of an application through HTTP protocol.
+
+REST, REpresentational State Transfer, an architectural style that provides standards between computer systems on the web for easier communication. REST-compliant systems are called RESTful systems.
+
+REST requires a client to make a request to the server to retrieve or modify data.
+
+HTTP methods:
+- GET - retrieve a specific resource
+- POST - create a new resource
+- PUT - update a specific resource
+- DELETE - remove a specific resource
+
+FETCH is a JavaScript interface that makes requests and reponses. The method `fetch()` fetches resources asynchronously.
+
+CRUD stands for Create, Read, Update, and Delete, which are the 4 basic operations for a model. common for constructing web applications.
