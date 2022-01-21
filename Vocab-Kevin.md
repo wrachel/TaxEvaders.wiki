@@ -156,15 +156,19 @@ O(n^p) - algorithm runs n^p times
 
 ### Creating a Class, describe Naming Conventions // Constructor, describe why there is no return // Accessor methods, relationship to getter // Mutator methods, relationship to setter, describe void return type // this Keyword
 ```java
+// naming conventions: don't use single-letter variable names and choose a name that reflects the variable's purpose
 public class Chicken {
    private String color;
    private int age;
 
+// no return on the constructor because it isn't called directly by the code
+// the "this" keyword refers to the current object and is used to avoid naming conflicts
   public Chicken(String color, int age) {
     this.color = color;
     this.age = age;
   }
 
+// accessor methods access or get the value of the instance variable
   public String getColor() {
     return color;
   }
@@ -173,6 +177,8 @@ public class Chicken {
     return age;
   }
 
+// mutator methods mutate or set the value of the instance variable
+// void return type means that nothing is returned
   public void setColor(String color) {
     this.color = color;
   }
@@ -184,11 +190,34 @@ public class Chicken {
 }
 ```
 ### Static variables, Class variables
-### Static methods, Class methods
+static or class variables belong to a class and not a particular instance
 
-### main method, tester methods
+a common property of all objects
+
+```java
+public class Person {
+private static String species;
+private String name;
+...
+}
+```
+
+### Static methods, Class methods // main method, tester methods
+static methods can be called without creating an object of class
+```java
+public static void main(String[] args) {}
+```
+
 ### Inheritance, extends
+child class inherits the properties of the parent class
+```java
+public class Poodle extends Dog {
+}
+```
+
 ### Subclass constructor, super Keyword
+
+
 ### Overloading a method, same name different parameters
 ### Overriding a method, same signature of a method
 ### Abstract Class, Abstract Method
