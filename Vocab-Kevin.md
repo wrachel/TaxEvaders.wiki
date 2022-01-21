@@ -208,18 +208,56 @@ static methods can be called without creating an object of class
 public static void main(String[] args) {}
 ```
 
-### Inheritance, extends
+### Inheritance, extends // Subclass constructor, super Keyword // Overloading a method, same name different parameters
 child class inherits the properties of the parent class
+
+use `super` in order to access the parent class' constructor. it can also be used to access the parent class' variables and methods
+
+overloading a method means that the method is defined multiple times but have different number/order/data-types of parameters
 ```java
+public class Dog {
+
+  private String name;
+
+  public Dog {
+  }
+
+  public Dog(String name) {
+    this.name = name;
+  }
+
+}
+
 public class Poodle extends Dog {
+
+  public Poodle {
+    super();
+  }
+
+  public Poodle(String name) {
+    super(name);
+  }
+
 }
 ```
 
-### Subclass constructor, super Keyword
-
-
-### Overloading a method, same name different parameters
 ### Overriding a method, same signature of a method
+allows a child class to implement a method that has already been implemented by one of its parent classes
+```java
+public class Fruit {
+  public String sayMessage {
+    return "i'm a fruit!";
+  }
+}
+
+public class Orange extends Fruit {
+  @Override
+  public String sayMessage {
+    return "i'm an orange!";
+  }
+}
+```
+
 ### Abstract Class, Abstract Method
 ### Object superclass methods: toString(), compare(), clone()
 ### Late binding of object, referencing superclass object, ie Animal a = new Chicken(); Animal b = new Goat();
