@@ -11,7 +11,7 @@ double c = ( (double) a / b);
 >if `(a / b)` wasn't casted, `c` would equal `0` instead of `0.4285...`. An int will truncate the decimals in order to make it an integer.
 
 ### Wrapper Classes, why wrap int, double
-using primitive data types as objects
+using Integer data types as objects
 ```java
 Integer number = 100;
 String numberButString = number.toString();
