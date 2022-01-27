@@ -6,7 +6,7 @@ converting data from one data type to another
 int a = 3;
 int b = 7;
 
-double c = (double) (a / b);
+double c = ( (double) a / b);
 ```
 >if `(a / b)` wasn't casted, `c` would equal `0` instead of `0.4285...`. An int will truncate the decimals in order to make it an integer.
 
