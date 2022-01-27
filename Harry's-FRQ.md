@@ -13,7 +13,7 @@ Part 1 was a nice exercise with for loops. I had to figure out how to compare th
 Part 1 was kind of basic. It just dealt with constructors. Part two was more fun since my code was practical in a way I guess. An annoying thing though was trying to implement it into the website. I had to figure out how to store each value in a separate variables and then transfer them to the thymeleaf file for output. A return statement only returns one value. Now that I think about it, I could've used an array to store the values and return the array. But oh well, using a switch case statement works too. Integrating this FRQ part 2 to user input and outputting the output was my only grievance for this one.
 
 # FRQ 6
-
+I kind of flubbed question 1. I thought that it was like the ctrl+f command where we were supposed to find a word that contained the string. But, it was just finding the word that ended with the string. I kind of wasted a couple hours of my life that I want back. It was interesting trying to get the evaluation expression just right. In the process, I learned about .substring which was interesting and convenient. I wanted to have the string array become user input but I soon realized the difficulties in doing that. I didn't have the coding knowledge or time to do that sort of thing. Maybe I would if I was Bryant. Part two was bit of a brain exercise as I had to figure out how to manipulate array data of multiple employees. Overall, not a terrible FRQ to do. 
 
 # FRQ 7
-
+This one was a bit difficult. I had to figure out how to count the amount of username generated. Plus, I had figure out how to rearrange the last name which will vary in length since it is given by user input. I eventually figured it out. It involved some intricate manipulation of arrays and a sleepless night. 
