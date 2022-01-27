@@ -79,7 +79,7 @@ for (int i = 0; i < 10; i++) {
 
 // enhanced for loop
 String[] colors = {"red", "green", "blue"};
-for (color : colors) {
+for (String color : colors) {
 // stuff
 }
 ```
