@@ -151,3 +151,52 @@ names.add("Kevin"); // adds "Kevin" to ArrayList names
 names.add(2, "Bob"); // adds "Bob" to ArrayList names after the 2nd element, so it will be the 3rd element
 names.remove(2); // removes the element at index 2 of ArrayList names
 ```
+
+## FRQ 8
+
+### 2D Arrays
+To traverse a 2D Array, you should use a nested loop.
+```java
+int highestYield = 0;
+int highestI = 0;
+int highestJ = 0;
+for(int i = 0; i<farmPlots.length; i++) {
+    for(int j = 0; j<farmPlots[i].length;j++) {
+        if(Objects.equals(farmPlots[i][j].getCropType(), c)) {
+            if(farmPlots[i][j].getCropYield()>highestYield) {
+                highestYield = farmPlots[i][j].getCropYield();
+                highestI = i;
+                highestJ = j;
+            }
+        }
+    }
+}
+```
+
+## FRQ 9
+
+### Superclasses and Subclasses
+```java
+public class Herbivore extends Animal
+```
+
+### super keyword and overriding
+```java
+@Override
+public String toString() {
+    return super.toString() + " with tusks " + tuskLength + " meters long";
+}
+```
+
+## FRQ 10
+
+### Recursion
+a loop that basically calls itself
+```java
+public static int gcf(int a, int b) {
+if(a%b == 0) {
+    return b;
+}
+return gcf(b, a%b);
+}
+```
