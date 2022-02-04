@@ -1,3 +1,10 @@
+# How to Navigate Kevin's FRQS
+1. Visit the runtime link: [Nighthawk Security Application](https://taxevasion.pentahex.xyz/)
+2. In the navigation bar, click `MINILABS` and then `KEVIN`.
+3. On the right side of the screen is a list of the different FRQS. Press any to view the FRQ for the respective unit.
+4. In the individual FRQ pages, under the title there is a link to the code.
+
+# FRQ Highlights
 ## FRQ 2
 
 ### Calling a Constructor
