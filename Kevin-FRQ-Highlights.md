@@ -194,9 +194,9 @@ public String toString() {
 a loop that basically calls itself
 ```java
 public static int gcf(int a, int b) {
-if(a%b == 0) {
-    return b;
-}
-return gcf(b, a%b);
+    if(a%b == 0) {
+        return b;
+    }
+    return gcf(b, a%b);
 }
 ```
