@@ -18,11 +18,11 @@ I kind of flubbed question 1. I thought that it was like the ctrl+f command wher
 # FRQ 7
 This one was a bit difficult. I had to figure out how to count the amount of username generated. Plus, I had figure out how to rearrange the last name which will vary in length since it is given by user input. I eventually figured it out. It involved some intricate manipulation of arrays and a sleepless night. 
 
-#FRQ8
+# FRQ8
 This one was a bit confusing at first and daunting, not gonna lie. It took me a while to implement and I felt that the process doing so was sort of slow. There might have been a better way but I'm just doing what I think works. It wasn't as bad as it looked like at first. I learned how to manipulate 2d arrays and set values to each cell. Then turn that into another 2D array. Then I used for loops to figure out the column and highest yield stuff. One thing that sucks is that I can't input the same yield for the same crop. Otherwise, the computer stupid and thinks that there is no high yield. This one definitely could have some improvement to make sure it can run properly in case of errors but I think that's a project for another day. 
 
-#FRQ9
+# FRQ9
 This one dealt with inheritance. It wasn't terribly hard to do. I just had to construct strings using different inputs. One thing I did learn was that parent methods can be used by lower level classes. Even if the lower level class doesn't have the method. I didn't know this before which gave me a panic attack because I was very confused on how this FRQ was going to be executed. I figure it out though in the end. The implementation part wasn't hard as well. It was just some basic user input.  
 
-#FRQ10
+# FRQ10
 This one was simple yet complicated. I hate trying to figure out recursion and get the results that I want. It trips me up every time. I can do simple ones like a palindrome. This recursion usage was sort of in the middle. It wasn't difficult but not too easy either. Luckily, figuring out the code for the recursion was only needed in part a. Part b was easier since I already got the hard stuff figured out. It was just a simple matter of division. Overall, FRQ was a headscratcher at first but was easier once I figured out the recursion loop. 
