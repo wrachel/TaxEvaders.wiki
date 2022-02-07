@@ -17,3 +17,9 @@ I kind of flubbed question 1. I thought that it was like the ctrl+f command wher
 
 # FRQ 7
 This one was a bit difficult. I had to figure out how to count the amount of username generated. Plus, I had figure out how to rearrange the last name which will vary in length since it is given by user input. I eventually figured it out. It involved some intricate manipulation of arrays and a sleepless night. 
+
+#FRQ8
+This one was a bit confusing at first and daunting, not gonna lie. It took me a while to implement and I felt that the process doing so was sort of slow. There might have been a better way but I'm just doing what I think works. It wasn't as bad as it looked like at first. I learned how to manipulate 2d arrays and set values to each cell. Then turn that into another 2D array. Then I used for loops to figure out the column and highest yield stuff. One thing that sucks is that I can't input the same yield for the same crop. Otherwise, the computer stupid and thinks that there is no high yield. This one definitely could have some improvement to make sure it can run properly in case of errors but I think that's a project for another day. 
+
+#FRQ9
+
