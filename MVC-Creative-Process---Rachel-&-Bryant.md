@@ -9,7 +9,7 @@ Us at the Tax Evaders team really believe in helping people store their password
 There will be many places where our website uses MVC. The main function, users entering their passwords, will use a database and API to pass passwords through our project. In addition, some additional features like a password checker or password generator will also take user input.
 
 
-## Design Ideas:
+## Design Ideas: (a small portion since this is just pairs)
 
 ### Database Usage
 The Database is very key to our project, since it's what stores the users passwords. We will also be implementing encryption to keep passwords secure. 
